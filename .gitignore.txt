@@ -1,0 +1,14 @@
+# NetBeans specific
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Compiled class files
+*.class
+
+# Don't ignore these needed files
+!manifest.mf
+!build.xml
